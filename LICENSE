@@ -1,0 +1,48 @@
+X Bank Source-Available License (Evaluation Only)
+
+Copyright (c) 2026 Selçuk Yörümez. All rights reserved.
+
+1. PERMITTED USE
+   You are granted a limited, non-exclusive, non-transferable, revocable
+   permission to:
+   (a) view and read the source code;
+   (b) fork the repository on GitHub, as allowed by GitHub's Terms of Service;
+   (c) download, build and run the software on your own computer, and modify
+       it locally, solely for personal, non-commercial evaluation, learning
+       and testing.
+
+2. RESTRICTIONS
+   Without the prior written permission of the copyright holder, you may not:
+   (a) copy, publish, upload, distribute or otherwise make available the
+       source code, a binary build, or any modified or derivative version of
+       them to any third party or on any website, repository or platform
+       (other than a GitHub fork under section 1(b));
+   (b) use the software or any part of it for any commercial purpose, or in
+       any product, service or project other than your private evaluation;
+   (c) sublicense, sell or rent the software;
+   (d) present the software or any part of it as your own work, or remove or
+       alter this license or any copyright notice;
+   (e) use the software with real customer, personal or financial data.
+
+3. OWNERSHIP
+   The software is licensed, not sold. All rights not expressly granted in
+   this license are reserved by the copyright holder.
+
+4. TERMINATION
+   This license terminates automatically if you breach any of its terms. Upon
+   termination you must stop using the software and delete all copies.
+
+5. EDUCATIONAL SOFTWARE
+   The software is a simulation created for educational purposes. It is not
+   a real banking system and must not be used to handle real money or data.
+
+6. NO WARRANTY AND LIMITATION OF LIABILITY
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+   COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+   WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF
+   OR IN CONNECTION WITH THE SOFTWARE OR ITS USE.
+
+7. GOVERNING LAW
+   This license is governed by the laws of the Republic of Türkiye.

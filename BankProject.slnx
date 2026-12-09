@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="BankProject/BankProject.csproj" Id="8efc090f-c776-4f63-8d1c-cdcde450ce74" />
+  <Project Path="xbank.dll/xbank.dll.csproj" Id="181ca7f9-c2e7-4f29-abdf-6271ca6aab56" />
+</Solution>
