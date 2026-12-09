@@ -46,7 +46,7 @@ XBank-Project/
 
 1. Depoyu klonlayın:
    ```bash
-   git clone https://github.com/<kullanici-adi>/XBank-Project.git
+   git clone https://github.com/<selcukyrmz>/XBank-Project.git
    ```
 2. Veritabanını kurun (mevcut `xbank` tablolarını siler ve yeniden oluşturur):
    ```bash
