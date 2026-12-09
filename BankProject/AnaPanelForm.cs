@@ -320,10 +320,5 @@ namespace BankProject
             if (bekliyor) return;
             HesapOzet();
         }
-
-        private void lblESP_Click(object sender, EventArgs e)
-        {
-           
-        }
     }
 }
