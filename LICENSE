@@ -1,6 +1,7 @@
 X Bank Source-Available License (Evaluation Only)
 
 Copyright (c) 2026 Selçuk Yörümez. All rights reserved.
+Repository: https://github.com/selcukyrmz/XBank-Project
 
 1. PERMITTED USE
    You are granted a limited, non-exclusive, non-transferable, revocable
@@ -46,3 +47,25 @@ Copyright (c) 2026 Selçuk Yörümez. All rights reserved.
 
 7. GOVERNING LAW
    This license is governed by the laws of the Republic of Türkiye.
+
+8. PERMISSION REQUESTS AND CONTACT
+   Any permission that this license requires "in writing" (for example, to
+   publish, redistribute or commercially use the software) must be requested
+   from the copyright holder, Selçuk Yörümez, by e-mail at
+   selcukyrmz@gmail.com, through his GitHub profile
+   (https://github.com/selcukyrmz), or by opening an issue in the repository
+   https://github.com/selcukyrmz/XBank-Project. No permission is granted
+   unless it is confirmed in writing by the copyright holder.
+
+9. LANGUAGE
+   A short summary in Turkish is provided below for convenience only. If
+   there is any conflict between the Turkish summary and the English text
+   above, the English text prevails.
+
+   ÖZET (bilgi amaçlıdır): Kaynak kodu inceleyebilir, GitHub'da fork'layabilir
+   ve kendi bilgisayarınızda kişisel, ticari olmayan öğrenme ve deneme amacıyla
+   çalıştırabilirsiniz. Yazılı izin olmadan kodu yeniden yayınlayamaz, ticari
+   amaçla kullanamaz, kendi eseriniz gibi sunamaz ve gerçek müşteri ya da
+   finansal verilerle kullanamazsınız. İzin talepleri için selcukyrmz@gmail.com
+   adresinden, GitHub profilimden (https://github.com/selcukyrmz) veya
+   depodaki Issues bölümünden bana ulaşabilirsiniz.
