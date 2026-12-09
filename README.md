@@ -16,6 +16,20 @@ Windows Forms (C#) ve MySQL ile geliştirilmiş, **ATM / internet bankacılığ�
 - **Havale:** IBAN veya hesap no ile; gönderen ve alıcı için ayrı kayıt oluşur.
 - **Hesap özeti:** Son işlemler, renkli gelir/gider gösterimi, maskelenmiş IBAN.
 
+## 📸 Ekran görüntüleri
+
+<table>
+  <tr>
+    <td align="center"><b>Giriş</b><br><img src="screenshots/giris.png" width="320"></td>
+    <td align="center"><b>Hesap oluştur</b><br><img src="screenshots/hesap-olustur.png" width="320"></td>
+    <td align="center"><b>Şifremi unuttum</b><br><img src="screenshots/sifremi-unuttum.png" width="320"></td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2"><b>Ana panel</b><br><img src="screenshots/ana-panel.png" width="480"></td>
+    <td align="center"><b>Hesap özeti</b><br><img src="screenshots/hesap-ozeti.png" width="320"></td>
+  </tr>
+</table>
+
 ## 🔐 Güvenlik ve veri bütünlüğü
 
 - Şifreler düz metin saklanmaz; **PBKDF2 (Rfc2898)** ile tuzlanıp hashlenir.
