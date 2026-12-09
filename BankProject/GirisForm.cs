@@ -87,8 +87,8 @@ namespace BankProject
                 this.Show();
             }
         }
+        
         // Açılışta Label-TextBox-PictureBox-Form ayarlamaları için -> Kontrol() fonksiyonu
-
         private void Kontrol()
         {
             // ------- Label ------- //
